@@ -5,7 +5,7 @@ class InventoryPage {
         this.driver = driver;
         this.titleText = By.className('title');
     }
-
+    
     async getTitle() {
         return await this.driver.findElement(this.titleText).getText();
     }

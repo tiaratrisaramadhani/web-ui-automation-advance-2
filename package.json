@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "mocha test/test-sauce-advance-2.js --reporter mochawesome"
+    "test": "mocha test/test-sauce.js --reporter mochawesome"
   },
   "keywords": [],
   "author": "",

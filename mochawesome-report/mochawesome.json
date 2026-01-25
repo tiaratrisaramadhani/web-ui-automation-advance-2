@@ -5,9 +5,9 @@
     "passes": 2,
     "pending": 0,
     "failures": 0,
-    "start": "2025-12-27T04:34:04.026Z",
-    "end": "2025-12-27T04:34:08.107Z",
-    "duration": 4081,
+    "start": "2026-01-25T02:56:45.672Z",
+    "end": "2026-01-25T02:56:52.746Z",
+    "duration": 7074,
     "testsRegistered": 2,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,25 +18,25 @@
   },
   "results": [
     {
-      "uuid": "84014067-20e9-41b8-a9b3-487c6e19fe5d",
+      "uuid": "b9fcc126-e7d6-45ea-b4ae-7bbecc70d820",
       "title": "",
-      "fullFile": "C:\\Users\\Tiara\\OneDrive\\Documents\\Learn\\web-ui-automation-advance-2\\test\\test-sauce-advance-2.js",
-      "file": "\\test\\test-sauce-advance-2.js",
+      "fullFile": "C:\\Users\\Tiara\\OneDrive\\Documents\\Learn\\web-ui-automation-advance-2\\test\\test-sauce.js",
+      "file": "\\test\\test-sauce.js",
       "beforeHooks": [],
       "afterHooks": [],
       "tests": [],
       "suites": [
         {
-          "uuid": "0c0b1a67-20bc-4491-91d2-ba62f03af071",
-          "title": "Tugas Sesi 11 - Web UI Automation Advance 2",
-          "fullFile": "C:\\Users\\Tiara\\OneDrive\\Documents\\Learn\\web-ui-automation-advance-2\\test\\test-sauce-advance-2.js",
-          "file": "\\test\\test-sauce-advance-2.js",
+          "uuid": "11086c27-1487-4059-8388-3345a9310415",
+          "title": "Web UI Automation",
+          "fullFile": "C:\\Users\\Tiara\\OneDrive\\Documents\\Learn\\web-ui-automation-advance-2\\test\\test-sauce.js",
+          "file": "\\test\\test-sauce.js",
           "beforeHooks": [
             {
-              "title": "\"before all\" hook in \"Tugas Sesi 11 - Web UI Automation Advance 2\"",
-              "fullTitle": "Tugas Sesi 11 - Web UI Automation Advance 2 \"before all\" hook in \"Tugas Sesi 11 - Web UI Automation Advance 2\"",
+              "title": "\"before all\" hook in \"Web UI Automation\"",
+              "fullTitle": "Web UI Automation \"before all\" hook in \"Web UI Automation\"",
               "timedOut": false,
-              "duration": 1922,
+              "duration": 5082,
               "state": null,
               "speed": null,
               "pass": false,
@@ -45,18 +45,18 @@
               "context": null,
               "code": "driver = await new Builder().forBrowser('chrome').build();\nloginPage = new LoginPage(driver);\ninventoryPage = new InventoryPage(driver);",
               "err": {},
-              "uuid": "db94f699-5961-4cc9-a961-67b8c5ad614e",
-              "parentUUID": "0c0b1a67-20bc-4491-91d2-ba62f03af071",
+              "uuid": "adb533de-0469-4db4-acfd-3817b1db48f1",
+              "parentUUID": "11086c27-1487-4059-8388-3345a9310415",
               "isHook": true,
               "skipped": false
             }
           ],
           "afterHooks": [
             {
-              "title": "\"after all\" hook in \"Tugas Sesi 11 - Web UI Automation Advance 2\"",
-              "fullTitle": "Tugas Sesi 11 - Web UI Automation Advance 2 \"after all\" hook in \"Tugas Sesi 11 - Web UI Automation Advance 2\"",
+              "title": "\"after all\" hook in \"Web UI Automation\"",
+              "fullTitle": "Web UI Automation \"after all\" hook in \"Web UI Automation\"",
               "timedOut": false,
-              "duration": 257,
+              "duration": 208,
               "state": null,
               "speed": null,
               "pass": false,
@@ -65,8 +65,8 @@
               "context": null,
               "code": "await driver.quit();",
               "err": {},
-              "uuid": "3f4efcae-2166-4bff-a744-908dfe304d3a",
-              "parentUUID": "0c0b1a67-20bc-4491-91d2-ba62f03af071",
+              "uuid": "dd6a52e2-6e5e-4ca0-a150-87110054038a",
+              "parentUUID": "11086c27-1487-4059-8388-3345a9310415",
               "isHook": true,
               "skipped": false
             }
@@ -74,9 +74,9 @@
           "tests": [
             {
               "title": "Skenario 1: Login Sukses menggunakan POM",
-              "fullTitle": "Tugas Sesi 11 - Web UI Automation Advance 2 Skenario 1: Login Sukses menggunakan POM",
+              "fullTitle": "Web UI Automation Skenario 1: Login Sukses menggunakan POM",
               "timedOut": false,
-              "duration": 1676,
+              "duration": 1645,
               "state": "passed",
               "speed": "slow",
               "pass": true,
@@ -85,16 +85,16 @@
               "context": null,
               "code": "await driver.get('https://www.saucedemo.com/');\nawait loginPage.login('standard_user', 'secret_sauce');\nconst title = await inventoryPage.getTitle();\nexpect(title).to.equal('Products');",
               "err": {},
-              "uuid": "cc5693fd-1284-4a74-932e-09dc72b88c86",
-              "parentUUID": "0c0b1a67-20bc-4491-91d2-ba62f03af071",
+              "uuid": "f5869d66-0769-4e2c-bbfa-a48b445b2dc0",
+              "parentUUID": "11086c27-1487-4059-8388-3345a9310415",
               "isHook": false,
               "skipped": false
             },
             {
               "title": "Skenario 2: Visual Testing - Ambil Screenshot Halaman Utama",
-              "fullTitle": "Tugas Sesi 11 - Web UI Automation Advance 2 Skenario 2: Visual Testing - Ambil Screenshot Halaman Utama",
+              "fullTitle": "Web UI Automation Skenario 2: Visual Testing - Ambil Screenshot Halaman Utama",
               "timedOut": false,
-              "duration": 207,
+              "duration": 123,
               "state": "passed",
               "speed": "slow",
               "pass": true,
@@ -103,21 +103,21 @@
               "context": null,
               "code": "const screenshot = await driver.takeScreenshot();\nfs.writeFileSync('./screenshots/baseline_inventory.png', screenshot, 'base64'); \nconsole.log(\"Visual Testing Berhasil: Screenshot tersimpan di folder screenshots/\");",
               "err": {},
-              "uuid": "ffe0279f-b7b9-4c31-8132-550eb172a561",
-              "parentUUID": "0c0b1a67-20bc-4491-91d2-ba62f03af071",
+              "uuid": "e8be3681-ecd4-4636-8969-67612ad1e67b",
+              "parentUUID": "11086c27-1487-4059-8388-3345a9310415",
               "isHook": false,
               "skipped": false
             }
           ],
           "suites": [],
           "passes": [
-            "cc5693fd-1284-4a74-932e-09dc72b88c86",
-            "ffe0279f-b7b9-4c31-8132-550eb172a561"
+            "f5869d66-0769-4e2c-bbfa-a48b445b2dc0",
+            "e8be3681-ecd4-4636-8969-67612ad1e67b"
           ],
           "failures": [],
           "pending": [],
           "skipped": [],
-          "duration": 1883,
+          "duration": 1768,
           "root": false,
           "rootEmpty": false,
           "_timeout": 60000
