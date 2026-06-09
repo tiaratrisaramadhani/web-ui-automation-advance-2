@@ -1,4 +1,3 @@
-````markdown
 # Web UI Automation Testing Framework
 
 This project is a Web UI Automation Testing framework using Selenium WebDriver, Mocha, and JavaScript.
@@ -97,11 +96,11 @@ mochawesome-report/mochawesome.html
 
 The report includes:
 
-* Test execution summary
-* Passed and failed test cases
-* Error details
-* Execution duration
-* Screenshot references
+- Test execution summary
+- Passed and failed test cases
+- Error details
+- Execution duration
+- Screenshot references
 
 ---
 
@@ -109,12 +108,12 @@ The report includes:
 
 This project demonstrates QA Automation skills including:
 
-* Web UI automation using Selenium WebDriver
-* Page Object Model (POM) implementation
-* Test framework design with JavaScript and Mocha
-* Automated test execution
-* Test reporting with Mochawesome
-* Screenshot-based test evidence
+- Web UI automation using Selenium WebDriver
+- Page Object Model (POM) implementation
+- Test framework design with JavaScript and Mocha
+- Automated test execution
+- Test reporting with Mochawesome
+- Screenshot-based test evidence
 
 The objective of this project is to improve application quality through automated web testing.
 
@@ -122,7 +121,4 @@ The objective of this project is to improve application quality through automate
 
 ## Application Under Test
 
-* Web-based application used for UI automation practice and testing
-
-```
-```
+- Web-based application used for UI automation practice and testing
