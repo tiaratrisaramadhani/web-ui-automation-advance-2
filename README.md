@@ -1,31 +1,29 @@
+````markdown
 # Web UI Automation Testing Framework
 
-## Overview
-
-This project is a Web UI Automation Testing Framework developed using JavaScript and Selenium WebDriver. The framework follows the Page Object Model (POM) design pattern to improve test maintainability, reusability, and scalability.
-
-The project includes automated test execution, visual validation through screenshots, and detailed test reporting using Mochawesome.
+This project is a Web UI Automation Testing framework using Selenium WebDriver, Mocha, and JavaScript.
 
 ---
 
-## Objectives
+## Tech Stack
 
-* Automate end-to-end web application testing
-* Implement Page Object Model (POM) architecture
-* Generate comprehensive test reports
-* Capture screenshots during test execution
-* Improve testing efficiency and regression coverage
+- Selenium WebDriver
+- JavaScript
+- Node.js
+- Mocha (Test Runner)
+- Page Object Model (POM)
+- Mochawesome Report
 
 ---
 
 ## Features
 
-- Page Object Model (POM) implementation
-- Automated UI test execution
-- Mochawesome HTML reports
-- Screenshot evidence generation
-- Modular and maintainable framework structure
-- Regression testing support
+- Web UI automation testing using Selenium WebDriver
+- JavaScript-based automation framework
+- Page Object Model (POM) architecture
+- Automated test execution
+- Mochawesome reporting integration
+- Screenshot capture during test execution
 
 ---
 
@@ -34,63 +32,29 @@ The project includes automated test execution, visual validation through screens
 ```text
 web-ui-automation/
 │
-├── pages/                # Page Object classes
-├── test/                 # Test scripts
-├── screenshots/          # Test execution screenshots
-├── mochawesome-report/   # HTML reports
-│
+├── pages/
+├── test/
+├── screenshots/
+├── mochawesome-report/
 ├── package.json
 ├── package-lock.json
 └── .gitignore
-```
+````
 
 ---
 
-## Technology Stack
+## Prerequisites
 
-- JavaScript
-- Node.js
-- Selenium WebDriver
-- Mocha
-- Mochawesome
+Before running this project, ensure you have installed:
 
----
-
-## Test Coverage
-
-### Authentication Testing
-
-- Verify login with valid credentials
-- Verify login with invalid credentials
-- Validate error messages
-- Verify logout functionality
-
-### UI Validation
-
-- Verify page elements visibility
-- Validate navigation flow
-- Verify user interactions
-
-### Visual Testing
-
-- Capture screenshots during execution
-- Validate UI consistency
+* Node.js
+* Google Chrome
+* ChromeDriver
+* npm
 
 ---
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone <repository-url>
-```
-
-Navigate to the project directory:
-
-```bash
-cd web-ui-automation
-```
+## How to Run
 
 Install dependencies:
 
@@ -98,11 +62,7 @@ Install dependencies:
 npm install
 ```
 
----
-
-## Running Tests
-
-Run all automated tests:
+Run test:
 
 ```bash
 npm test
@@ -116,59 +76,53 @@ npx mocha
 
 ---
 
-## Test Reporting
+## Test Coverage
 
-After test execution, open the generated Mochawesome report:
+* Login Testing
+* Form Validation Testing
+* UI Element Verification
+* Navigation Testing
+* Screenshot Capture
+* Page Object Model (POM) Implementation
+
+---
+
+## Reporting
+
+After test execution, open Mochawesome Report:
 
 ```text
 mochawesome-report/mochawesome.html
 ```
 
-The report contains:
+The report includes:
 
-- Execution summary
-- Passed and failed test cases
-- Error details
-- Execution duration
-- Screenshot references
+* Test execution summary
+* Passed and failed test cases
+* Error details
+* Execution duration
+* Screenshot references
 
 ---
 
-## Screenshot Evidence
+## Purpose
 
-All screenshots generated during test execution are stored in:
+This project demonstrates QA Automation skills including:
 
-```text
-screenshots/
+* Web UI automation using Selenium WebDriver
+* Page Object Model (POM) implementation
+* Test framework design with JavaScript and Mocha
+* Automated test execution
+* Test reporting with Mochawesome
+* Screenshot-based test evidence
+
+The objective of this project is to improve application quality through automated web testing.
+
+---
+
+## Application Under Test
+
+* Web-based application used for UI automation practice and testing
+
 ```
-
-These screenshots can be used as supporting evidence for:
- - Defect reporting
- - Test documentation
- - Regression testing results
-
----
-
-## Design Pattern
-
-This framework implements the Page Object Model (POM) design pattern.
-
-Benefits:
- - Improved maintainability
- - Better code organization
- - Reduced code duplication
- - Easier scalability
-
----
-
-## Learning Outcomes
-
-Through this project, I gained hands-on experience in:
-
- - UI Test Automation
- - Selenium WebDriver
- - Page Object Model (POM)
- - Test Reporting with Mochawesome
- - Automation Framework Design
- - Visual Testing
- - Test Case Implementation
+```
